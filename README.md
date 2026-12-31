@@ -1,5 +1,4 @@
-```diff
-! ## ⋮ ⌗ ┆𑣲 "don't you never leave love aside, arthur. it's all we got" ˎˊ˗```
+! ## ⋮ ⌗ ┆𑣲 "don't you never leave love aside, arthur. it's all we got" ˎˊ˗
 
 <img width="1198" height="421" alt="image" src="https://github.com/user-attachments/assets/4d8e5c4e-3b68-43b7-90fe-56e01254cfd1" />
 
