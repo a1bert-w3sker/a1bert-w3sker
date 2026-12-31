@@ -11,7 +11,7 @@
 ! 𖤓 c+h any time
 ! 𖤓 average dni criteria
 
-! 𖤓 i currently really like red dead redemption and resident evil ! \
+! 𖤓 i currently really like red dead redemption and resident evil ! 
 ```
 
 𖤓 [check out my straw if you want to learn more about me, or leave me a message](https://buttho2esurfers.straw.page) \
