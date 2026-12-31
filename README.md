@@ -18,6 +18,12 @@ $\color{#EAB308}{\textsf{𖤓 i currently really like red dead redemption and re
 <img width="1198" height="333" alt="image" src="https://github.com/user-attachments/assets/d26ecc42-cc89-475e-a86d-cbf6c6cf1431" />
 
 
+test
+$\color{#EAB308}{\textsf{ཐི༏ཋྀ﹕۫・}}$ $\color{#F97316}{\textsf{usually offtab, whisper to interact}}$
+$\color{#EAB308}{\textsf{𖤓}}$ $\color{#F97316}{\textsf{c+h any time}}$
+$\color{#EAB308}{\textsf{𖤓}}$ $\color{#F97316}{\textsf{average dni criteria}}$
+
+$\color{#EAB308}{\textsf{𖤓}}$ $\color{#F97316}{\textsf{i currently really like red dead redemption and resident evil !}}$
 
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
