@@ -11,7 +11,7 @@ $\color{#F97316}{\textsf{ཐི༏ཋྀ﹕۫・ usually offtab, whisper to inte
 $\color{#EAB308}{\textsf{𖤓 c+h any time}}$ \
 $\color{#F97316}{\textsf{𖤓 average dni criteria}}$ 
 
-$\color{#EAB308}{\textsf{𖤓 i currently really like red dead redemption and resident evil !}}$
+$\color{#EAB308}{\textsf{𖤓}}$ i currently really like red dead redemption and resident evil !}}$
 
 
 $\color{#EAB308}{\textsf{𖤓}}$ [check out my straw if you want to learn more about me, or leave me a message](https://buttho2esurfers.straw.page) \
