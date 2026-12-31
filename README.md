@@ -9,10 +9,11 @@
  𖤓 c+h any time \
  𖤓 average dni criteria \
  \
-i currently really like red dead redemption and resident evil ! \
-i really freaking enjoy western media \ 
-\
-<img width="500" height="254" alt="image" src="https://github.com/user-attachments/assets/02f6f013-034b-4e69-a726-3335cb01ad5f" />
+𖤓 i currently really like red dead redemption and resident evil ! \
+𖤓 [check out my straw if you want to learn more about me, or leave me a message](https://buttho2esurfers.straw.page) \
+<img width="1198" height="333" alt="image" src="https://github.com/user-attachments/assets/d26ecc42-cc89-475e-a86d-cbf6c6cf1431" />
+
+
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 <!--
