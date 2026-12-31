@@ -1,3 +1,5 @@
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=AC9C33&background=835134BD&width=435&lines=welcome+to+my+github!!)](https://git.io/typing-svg)
+
 $\color{#EAB308}{\textsf{ \char35\char35 ⋮ ⌗ ┆𑣲 "don't you never leave love aside, arthur. it's all we got" ˎˊ˗}}$
 
 
@@ -19,6 +21,5 @@ $\color{#F97316}{\textsf{𖤓}}$ [check out my straw if you want to learn more a
 
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-$\color{#9A3412}{\textsf{test}}\mspace{-225mu}\color{#FDE047}{\textsf{test}}$ \ 
-• \mathcal{TEST}
+
 
