@@ -1,11 +1,11 @@
-## "we're thieves in a world that don't want us no more."
+## "dont you never leave love aside arthur, its all we got"
 
 <img width="1198" height="421" alt="image" src="https://github.com/user-attachments/assets/4d8e5c4e-3b68-43b7-90fe-56e01254cfd1" />
 
 
 ︎⊱─────•⋅⊰༻·𖥔·༺⊱⋅•─────⊰⊱─────•⋅⊰༻·𖥔·༺⊱⋅•─────⊰⊱─────•⋅⊰༻·𖥔·༺⊱⋅•─────⊰⊱─────•⋅⊰༻·𖥔·༺⊱⋅•─────⊰
 
-usually offtab, whisper to interact
+ ׅ ཐི༏ཋྀ﹕۫・ usually offtab, whisper to interact
 c+h any time
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 <!--
