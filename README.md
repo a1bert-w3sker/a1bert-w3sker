@@ -19,4 +19,6 @@ $\color{#F97316}{\textsf{𖤓}}$ [check out my straw if you want to learn more a
 
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-$\color{#9A3412}{\textsf{test}}\mspace{-225mu}\color{#FDE047}{\textsf{test}}$
+$\color{#9A3412}{\textsf{test}}\mspace{-225mu}\color{#FDE047}{\textsf{test}}$ \ 
+• \mathcal{TEST}
+
