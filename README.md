@@ -1,13 +1,13 @@
-## ⋮ ⌗ ┆𑣲 "don't you ever leave love aside, arthur. it's all we got" ˎˊ˗
+## ⋮ ⌗ ┆𑣲 "don't you never leave love aside, arthur. it's all we got" ˎˊ˗
 
 <img width="1198" height="421" alt="image" src="https://github.com/user-attachments/assets/4d8e5c4e-3b68-43b7-90fe-56e01254cfd1" />
 
 
 ︎⊱─────•⋅⊰༻·𖥔·༺⊱⋅•─────⊰⊱─────•⋅⊰༻·𖥔·༺⊱⋅•─────⊰⊱─────•⋅⊰༻·𖥔·༺⊱⋅•─────⊰⊱─────•⋅⊰༻·𖥔·༺⊱⋅•─────⊰
 
- ׅ ཐི༏ཋྀ﹕۫・ usually offtab, whisper to interact
-༒︎ c+h any time
-༒︎ average dni criteria
+ ׅ ཐི༏ཋྀ﹕۫・ usually offtab, whisper to interact \
+ ༒︎ c+h any time \
+ ༒︎ average dni criteria \
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 <!--
 **a1bert-w3sker/a1bert-w3sker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
