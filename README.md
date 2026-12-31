@@ -6,7 +6,8 @@
 ︎⊱─────•⋅⊰༻·𖥔·༺⊱⋅•─────⊰⊱─────•⋅⊰༻·𖥔·༺⊱⋅•─────⊰⊱─────•⋅⊰༻·𖥔·༺⊱⋅•─────⊰⊱─────•⋅⊰༻·𖥔·༺⊱⋅•─────⊰
 
  ׅ ཐི༏ཋྀ﹕۫・ usually offtab, whisper to interact
-c+h any time
+༒︎ c+h any time
+༒︎ average dni criteria
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 <!--
 **a1bert-w3sker/a1bert-w3sker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
