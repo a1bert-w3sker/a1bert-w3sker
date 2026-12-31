@@ -1,4 +1,5 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Smokum&pause=1000&color=EAB308&background=B35310&width=435&lines=welcome+to+my+github!!)](https://git.io/typing-svg)
+
 $\color{#EAB308}{\textsf{ \char35\char35 ⋮ ⌗ ┆𑣲 "don't you never leave love aside, arthur. it's all we got" ˎˊ˗}}$
 
 
