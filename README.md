@@ -10,7 +10,7 @@
 ! ཐི༏ཋྀ﹕۫・ usually offtab, whisper to interact
 ! 𖤓 c+h any time
 ! 𖤓 average dni criteria
-!
+
 ! 𖤓 i currently really like red dead redemption and resident evil ! \
 ```
 
