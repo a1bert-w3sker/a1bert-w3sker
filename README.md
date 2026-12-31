@@ -9,7 +9,7 @@ $\color{#EAB308}{\textsf{! \char35\char35 ⋮ ⌗ ┆𑣲 "don't you never leave
 
 $\color{#F97316}{\textsf{ཐི༏ཋྀ﹕۫・ usually offtab, whisper to interact}}$ \
 $\color{#EAB308}{\textsf{𖤓 c+h any time}}$ \
-$\color{#F97316}{\textsf{𖤓 average dni criteria}}$ \
+$\color{#F97316}{\textsf{𖤓 average dni criteria}}$ 
 
 $\color{#EAB308}{\textsf{𖤓 i currently really like red dead redemption and resident evil !}}$
 
