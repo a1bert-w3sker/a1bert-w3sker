@@ -4,10 +4,16 @@
 
 
 ︎⊱─────•⋅⊰༻·𖥔·༺⊱⋅•─────⊰⊱─────•⋅⊰༻·𖥔·༺⊱⋅•─────⊰⊱─────•⋅⊰༻·𖥔·༺⊱⋅•─────⊰⊱─────•⋅⊰༻·𖥔·༺⊱⋅•─────⊰
-
+\
  ׅ ཐི༏ཋྀ﹕۫・ usually offtab, whisper to interact \
- ༒︎ c+h any time \
- ༒︎ average dni criteria \
+ 𖤓 c+h any time \
+ 𖤓 average dni criteria \
+ \
+i currently really like red dead redemption and resident evil ! \
+i really freaking enjoy western media \ 
+\
+<img width="500" height="254" alt="image" src="https://github.com/user-attachments/assets/02f6f013-034b-4e69-a726-3335cb01ad5f" />
+
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 <!--
 **a1bert-w3sker/a1bert-w3sker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
