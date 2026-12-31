@@ -5,7 +5,7 @@ $\color{#EAB308}{\textsf{! \char35\char35 ⋮ ⌗ ┆𑣲 "don't you never leave
 
 
 $\color{#8B5A2B}{\textsf{︎⊱─────•⋅⊰༻·𖥔·༺⊱⋅•─────⊰⊱─────•⋅⊰༻·𖥔·༺⊱⋅•─────⊰⊱─────•⋅⊰༻·𖥔·༺⊱⋅•─────⊰⊱─────•⋅⊰༻·𖥔·༺⊱⋅•─────⊰}}$
-\
+
 
 $\color{#F97316}{\textsf{ཐི༏ཋྀ﹕۫・ usually offtab, whisper to interact}}$ \
 $\color{#EAB308}{\textsf{𖤓 c+h any time}}$ \
